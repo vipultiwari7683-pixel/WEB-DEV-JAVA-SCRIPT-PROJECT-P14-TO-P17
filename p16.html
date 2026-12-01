@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript String Functions</title>
+    <link rel = "stylesheet" href = "p16.css">
+</head>
+<script src="p16.js" defer></script>
+<body>
+    <h1>JavaScript String Functions</h1>
+    <div class="container">
+        <div class="card">
+            <h2>1. Format Name</h2>
+            <input type="text" id="name"
+                   placeholder="Enter your name">
+            <button onclick="showName()">
+                Format Name
+            </button>
+            <p class="result" id="nameResult"></p>
+        </div>
+        <div class="card">
+            <h2>2. Create URL Slug</h2>
+            <input type="text" id="slug"
+                   placeholder="Enter a title">
+            <button onclick="showSlug()">
+                Generate Slug
+            </button>
+            <p class="result" id="slugResult"></p>
+        </div>
+        <div class="card">
+            <h2>3. Truncate Text</h2>
+            <input type="text" id="text"
+                   placeholder="Enter a long sentence">
+            <button onclick="showTruncate()">
+                Truncate Text
+            </button>
+            <p class="result" id="textResult"></p>
+        </div>
+        <div class="card">
+            <h2>4. Mask Email Address</h2>
+            <input type="email" id="email"
+                   placeholder="Enter your email">
+
+            <button onclick="showEmail()">
+                Mask Email
+            </button>
+            <p class="result" id="emailResult"></p>
+        </div>
+    </div>
+    
+</body>
+</html>

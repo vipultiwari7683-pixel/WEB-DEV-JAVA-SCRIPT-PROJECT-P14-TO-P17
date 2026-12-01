@@ -1,0 +1,136 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .portfolio-card {
+            width: 350px;
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.4s ease,
+                        box-shadow 0.4s ease;
+            animation: cardEntrance 1s ease;
+        }
+        .portfolio-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .portfolio-card:focus-visible {
+            outline: 4px solid #2563eb;
+            outline-offset: 5px;
+        }
+        .card-image {
+            height: 190px;
+            background: linear-gradient(
+                135deg,
+                #2563eb,
+                #9333ea
+            );
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 55px;
+            position: relative;
+            overflow: hidden;
+        }
+        .card-image span {
+            animation: floating 3s ease-in-out infinite;
+        }
+        .card-content {
+            padding: 25px;
+        }
+        .card-content h2 {
+            font-size: 24px;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+        .card-content p {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+        .tags {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .tag {
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            transition: background 0.3s ease,
+                        transform 0.3s ease;
+        }
+        .tag:hover {
+            background: #93c5fd;
+            transform: scale(1.1);
+        }
+        .project-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s ease,
+                        transform 0.3s ease;
+        }
+        .project-btn:hover {
+            background: #1e40af;
+            transform: scale(1.05);
+        }
+        .project-btn:focus-visible {
+            outline: 3px solid #9333ea;
+            outline-offset: 4px;
+        }
+        @keyframes cardEntrance {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes floating {
+            0% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 400px) {
+            .portfolio-card {
+                width: 90%;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
